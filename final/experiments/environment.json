@@ -1,0 +1,10 @@
+{
+  "python": "F:\\dl_lab\\final\\.venv-train\\Scripts\\python.exe",
+  "torch": "2.11.0+cu128",
+  "ultralytics": "8.4.220",
+  "cuda_runtime": "12.8",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "pretrained_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "status": "forward check only; no fine-tuning performed"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "pipeline ready; personal collection and human review required",
+  "unit_tests_passed": 32,
+  "gpu_forward": true,
+  "gpu_nms_autograd": true,
+  "synthetic_one_epoch_training_save_reload": true,
+  "synthetic_prediction_and_map_eval": true,
+  "capture_review_and_resume_ui_smoke": true,
+  "working_gameplay_source_unchanged": true,
+  "real_task_fine_tuning_completed": false,
+  "real_task_performance_results_available": false,
+  "first_capture_session": "s01",
+  "capture_window": "Dataset Capture; waits for SPACE before saving"
+}

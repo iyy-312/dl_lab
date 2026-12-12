@@ -1,0 +1,13 @@
+session,person,split,condition,notes
+s01,p01,train,normal,first batch; vary hand position and distance
+s02,p01,train,normal,new physical batch; change background or camera position
+s03,p01,train,bright,bright but preserve visible finger detail
+s04,p01,train,bright,new physical batch; change light direction
+s05,p01,train,dim,dim but hand still visible
+s06,p01,train,dim,new physical batch; change distance and angle
+s07,p01,val,normal,independent capture; use for parameter selection
+s08,p01,val,bright,independent capture; use for parameter selection
+s09,p01,val,dim,independent capture; use for parameter selection
+s10,p01,test,normal,held-out batch; do not inspect scores to tune parameters
+s11,p01,test,bright,held-out batch; do not inspect scores to tune parameters
+s12,p01,test,dim,held-out batch; do not inspect scores to tune parameters

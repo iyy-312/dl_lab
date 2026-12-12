@@ -1,0 +1,11 @@
+# Only publish the final course project in this repository
+lab3/
+lab4/
+*.zip
+*.mp4
+*.mkv
+*.avi
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

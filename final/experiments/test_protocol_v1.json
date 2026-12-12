@@ -1,0 +1,21 @@
+{
+  "started_utc": "2026-12-02T07:54:02.508206+00:00",
+  "dataset_manifest_sha256": "973320ce93e422c40e1369f096d8dbbf7ae2f9f951e2a88f7875f552f9f5debd",
+  "weights_sha256": {
+    "basic": "797d9baea5564345af72d654c657dda26a7657236576ffbfadde64ac6b3da3bf",
+    "augmented": "28b1aab24d5af69d982103513627e79c3ce274eb4f4c23ded98096ea39d13658"
+  },
+  "rules_pinch_close": 0.35,
+  "yolo_conf": 0.5,
+  "shared_match_iou": 0.5,
+  "prediction_device": "cpu",
+  "shared_metrics": "fixed-IoU detection P/R/F1; not game success rate",
+  "rule_decoder_priority": [
+    "pinch distance",
+    "open_palm",
+    "fist",
+    "victory"
+  ],
+  "selection": "training/validation only; no tuning after this test protocol",
+  "completed_utc": "2026-12-02T07:55:31.054088+00:00"
+}

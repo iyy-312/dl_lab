@@ -1,0 +1,11 @@
+{
+  "description": "Rules baseline before detector dataset/training work; no trained detector weights",
+  "files": {
+    "gesture_control.py": "481d0bbd88f4a4d62743e4bcaf89d060aa32cb8925edc762c2af3010ca7b49ca",
+    "gesture_core.py": "fc5de2b97a66a578b78939351b4fc05c15fbacc2dce1ae4e6123760f71c9f4f1",
+    "requirements.txt": "640e42dd99092bec32ee332129b713613b5d13a06d4baedaff249a101d617bc7",
+    "README.md": "e4fb222d12038b28a5b54912ddad3edce7ae739fc7fb9f16e22c96a73b96e172",
+    "tools/input_probe.py": "faa62f5e62ded3045225471480016d0fc4c830a4e1d07b9622010def3e2eefe4",
+    "tests/test_gesture_control.py": "5cb053fa0f0ff876fc57175617175e32ea77aad355620b34ab6e08811f076dcf"
+  }
+}
